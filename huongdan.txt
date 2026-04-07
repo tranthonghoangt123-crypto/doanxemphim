@@ -1,0 +1,7 @@
+mở terminal
+cd server
+npm run seed
+npm start
+mở terminal
+cd movie
+npm run dev
